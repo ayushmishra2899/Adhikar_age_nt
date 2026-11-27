@@ -1,0 +1,1 @@
+# Adhikar_age_nt
